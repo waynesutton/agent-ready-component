@@ -50,3 +50,7 @@ prds/convex-auth-admin-roles-feedback.md
 # Local design mockups, not part of the published package
 mockup-react.html
 mockup-svelte.html
+
+# skills.sh (npx skills) installs stay local
+skills-lock.json
+.skill-lock.json
